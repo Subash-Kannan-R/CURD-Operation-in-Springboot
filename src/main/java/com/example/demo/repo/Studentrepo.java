@@ -8,3 +8,5 @@ import org.springframework.stereotype.Repository;
 public interface Studentrepo extends JpaRepository<Student, Long> {
     // Additional query methods can be defined here
 }
+
+
